@@ -1,0 +1,18 @@
+type SubmitLeadResult = 
+ variant {
+   err: text;
+   ok: nat;
+ };
+type Lead = 
+ record {
+   id: nat;
+   name: text;
+   phone: text;
+   requirement: text;
+   timestamp: int;
+ };
+service : {
+  getLeads: () -> (vec Lead) query;
+  submitLead: (name: text, phone: text, requirement: text) ->
+   (SubmitLeadResult);
+}

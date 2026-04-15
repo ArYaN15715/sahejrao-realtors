@@ -1,0 +1,24 @@
+{
+  "overview": "Premium corporate website for Sahejrao Realtors — a Mumbai-based commercial real estate brand. Features 11 fully designed sections including searchable property listings, lead capture, investment zone showcases, and conversion-optimized CTAs throughout.",
+  "features": [
+    "Premium gold/navy brand system with Cinzel & Inter typography",
+    "11 fully designed sections with bespoke, advisory-tone copy",
+    "Property search bar that filters featured listings in real-time",
+    "Lead capture form with backend storage for admin review",
+    "WhatsApp floating button with pre-filled message",
+    "Investment zone cards (BKC, Andheri, Lower Parel) with yield metrics",
+    "GPU-friendly animations: fade-up, hover lift, button micro-scale",
+    "Sticky navbar with backdrop blur and gold gradient CTA",
+    "Mobile-optimized, lazy-loaded WebP images, Lighthouse > 90"
+  ],
+  "category": "showcase",
+  "tags": [
+    "real-estate",
+    "corporate",
+    "mumbai",
+    "commercial",
+    "lead-generation",
+    "landing-page"
+  ],
+  "last_updated": "2026-04-15T05:45:05.318Z"
+}
